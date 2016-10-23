@@ -4,9 +4,9 @@ Second option is we need to scrape it.
 
 What we need 
 
-`copyright`
-`description`
-`language` ISO 639-3
-`recorded`
-`related_urls`
-`speakers` semi colon delimited list of names, et al is in its own token.
+- `copyright`
+- `description`
+- `language` ISO 639-3
+- `recorded`
+- `related_urls`
+- `speakers` semicolon delimited list of names, et al is in its own token.
